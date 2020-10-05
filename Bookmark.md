@@ -31,9 +31,9 @@ type BookmarkListRequestParams struct {
 	Folder          string
 }
 ```
-**Limit** is the maximum number of bookmarks the API should return - the maximum is 500.
+`Limit` is the maximum number of bookmarks the API should return - the maximum is 500.
 
-You can optionally pass a slice of bookmarks for **Skip** so the response won't contain them. Instapaper has a more intricate way of filtering out bookmarks, so you can pass your custom filtering string with **CustomHaveParam** - if this field is not empty, Skip will not be passed in the API call. [Read more at the official Instapaper API docs page](https://www.instapaper.com/api)
+You can optionally pass a slice of bookmarks for `Skip` so the response won't contain them. Instapaper has a more intricate way of filtering out bookmarks, so you can pass your custom filtering string with `CustomHaveParam` - if this field is not empty, `Skip` will not be passed in the API call. The weird name is related to how it's called in the API itself. [Read more at the official Instapaper API docs page](https://www.instapaper.com/api)
 
 Finally, you can get bookmarks from a specific folder by filling out the **Folder** parameter.
 
