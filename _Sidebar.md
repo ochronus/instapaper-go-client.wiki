@@ -1,4 +1,4 @@
 # API client docs
-* Basic concepts and conventions
-* Authentication
-* Bookmarks
+* [Basic concepts and conventions]()
+* [Authentication]()
+* [Bookmarks]()
