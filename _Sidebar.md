@@ -4,3 +4,7 @@
 * [Bookmarks](https://github.com/ochronus/instapaper-go-client/wiki/Bookmark)
     - [List](https://github.com/ochronus/instapaper-go-client/wiki/Bookmark#list)
     - [GetText](https://github.com/ochronus/instapaper-go-client/wiki/Bookmark#gettext)
+    - [Star and UnStar](https://github.com/ochronus/instapaper-go-client/wiki/Bookmark#star-and-unstar)
+    - [Archive and UnArchive](https://github.com/ochronus/instapaper-go-client/wiki/Bookmark#archive-and-unarchive)
+    - [DeletePermanently](https://github.com/ochronus/instapaper-go-client/wiki/Bookmark#deletepermanently)
+    - [Move](https://github.com/ochronus/instapaper-go-client/wiki/Bookmark#move)
