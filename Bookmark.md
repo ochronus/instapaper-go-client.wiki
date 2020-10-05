@@ -37,4 +37,4 @@ You can optionally pass a slice of bookmarks for **Skip** so the response won't 
 
 Finally, you can get bookmarks from a specific folder by filling out the **Folder** parameter.
 
-There's also a default set of parameters defined: DefaultBookmarkListRequestParams - this does no filtering and maxes out the number of returned items to 500.
+There's also a default set of parameters defined: `DefaultBookmarkListRequestParams` - this does no filtering and maxes out the number of returned items to 500.
