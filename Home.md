@@ -1,12 +1,2 @@
-# Bookmarks
+# Welcome to the instapaper-go-client docs
 
-## List
-
-```go
-svc := instapaper.BookmarkServiceOp{
-			Client: apiClient,
-		}
-		bookmarkList, err := svc.List(instapaper.BookmarkListRequestParams{
-			Limit: 5,
-		})
-```
