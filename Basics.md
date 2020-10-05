@@ -7,5 +7,6 @@ If you want to access the full API, you need two things:
 
 You can instantiate a new client like this:
 ```go
-apiClient, err := instapaper.NewClient("YOUR CLIENT ID", "YOUR CLIENT SECRET", "YOUR INSTAPAPER EMAIL ADDRESS", "YOUR INSTAPAPER PASSWORD")
+apiClient, err := instapaper.NewClient("YOUR CLIENT ID", "YOUR CLIENT SECRET", 
+                                       "YOUR INSTAPAPER EMAIL ADDRESS", "YOUR INSTAPAPER PASSWORD")
 ```
