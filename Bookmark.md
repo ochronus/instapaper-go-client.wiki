@@ -104,3 +104,17 @@ Basically, either a URL or Content or a (Content, PrivateSourceName) pair is req
 * `Content` - The (html/plaintext) content can be optionally supplied. Useful for content behind login, paywalls etc. Required when supplying `PrivateSourceName`
 * `PrivateSourceName` - When specified, the URL is completely ignored. Requires `Content` to be specified. Used for adding non-fetchable content, e.g. emails
 
+This is a sync operation, returning the newly created bookmark.
+
+
+```go
+bookmark, err := svc.Add(instapaper.BookmarkAddRequestParams{
+    Title:             "YOLO TITLE",
+    Content:           "YOLO",
+    PrivateSourceName: "None of your business pal ;)",
+})
+
+bookmark, err = svc.Add(instapaper.BookmarkAddRequestParams{
+    URL:             "https://golang.org/",
+})
+```
