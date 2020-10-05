@@ -72,4 +72,12 @@ err := svc.Move(bookmarkList.Bookmarks[0].ID, instapaper.FolderIDArchive) // equ
 err = svc.Move(bookmarkList.Bookmarks[0].ID, "12345") // Folder IDs are strings. I know, weird API :)
 ```
 
+### UpdateReadProgress
+Updates the read progress percentage on a specific bookmark
+```go
+err := svc.UpdateReadProgress(bookmarkList.Bookmarks[0].ID, 0.5, 0)
+```
+The first parameter is a float32 between 0.0 and 1.0 representing the read progress percentage.
+
+The second parameter is an optional Unix timestamp of when the update happened. If 0 is given, the current Unix timestamp is passed to the API call.
 
