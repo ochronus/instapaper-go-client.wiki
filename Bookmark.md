@@ -44,3 +44,32 @@ Returns the specified bookmark's processed text-view HTML, which is always text/
 ```go
 txt, err := svc.GetText(bookmarkList.Bookmarks[0].ID)
 ```
+
+### Star and Unstar
+Stars or un-stars the specific bookmark
+```go
+err := svc.Star(bookmarkList.Bookmarks[0].ID)
+err = svc.UnStar(bookmarkList.Bookmarks[0].ID)
+```
+
+### Archive and UnArchive
+Archives or un-archives the specific bookmark
+```go
+err := svc.Archive(bookmarkList.Bookmarks[0].ID)
+err = svc.UnArchive(bookmarkList.Bookmarks[0].ID)
+```
+
+### DeletePermanently
+WARNING this permanently deletes the specific bookmark!!!
+```go
+err := svc.DeletePermanently(bookmarkList.Bookmarks[0].ID)
+```
+
+### Move
+Moves the bookmark to a specific folder
+```go
+err := svc.Move(bookmarkList.Bookmarks[0].ID, instapaper.FolderIDArchive) // equivalent to archiving in this case
+err = svc.Move(bookmarkList.Bookmarks[0].ID, "12345") // Folder IDs are strings. I know, weird API :)
+```
+
+
