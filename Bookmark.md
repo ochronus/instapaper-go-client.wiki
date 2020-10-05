@@ -12,7 +12,7 @@ svc := instapaper.BookmarkServiceOp{
 			Limit: 5,
 		})
 ```
-This returns a BookmarkListResponse instance:
+This returns a `BookmarkListResponse` instance:
 ```go
 type BookmarkListResponse struct {
 	Bookmarks   []Bookmark
@@ -21,8 +21,8 @@ type BookmarkListResponse struct {
 }
 ```
 
-The RawResponse field contanins the unmodified response from Instapaper in case you want to decode it yourself or debug what's happening.
-You can use a BookmarkListRequestParams instance to define what you want returned:
+The `RawResponse` field contanins the unmodified response from Instapaper in case you want to decode it yourself or debug what's happening.
+You can use a `BookmarkListRequestParams` instance to define what you want returned:
 ```go
 type BookmarkListRequestParams struct {
 	Limit           int
