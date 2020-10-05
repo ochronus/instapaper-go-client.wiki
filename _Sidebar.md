@@ -8,3 +8,4 @@
     - [Archive and UnArchive](https://github.com/ochronus/instapaper-go-client/wiki/Bookmark#archive-and-unarchive)
     - [DeletePermanently](https://github.com/ochronus/instapaper-go-client/wiki/Bookmark#deletepermanently)
     - [Move](https://github.com/ochronus/instapaper-go-client/wiki/Bookmark#move)
+    - [UpdateReadProgress](https://github.com/ochronus/instapaper-go-client/wiki/Bookmark#updatereadprogress)
