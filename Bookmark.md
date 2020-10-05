@@ -81,3 +81,26 @@ The first parameter is a float32 between 0.0 and 1.0 representing the read progr
 
 The second parameter is an optional Unix timestamp of when the update happened. If 0 is given, the current Unix timestamp is passed to the API call.
 
+### Add
+Adds a new bookmark, either from a URL or from a supplied piece of content. Refer to the [official API description](https://www.instapaper.com/api) for a more detailed explanation.
+
+The parameter structure looks like this:
+```go
+type BookmarkAddRequestParams struct {
+	URL               string
+	Title             string
+	Description       string
+	Folder            string
+	ResolveFinalURL   bool
+	Content           string
+	PrivateSourceName string
+}
+```
+Basically, either a URL or Content or a (Content, PrivateSourceName) pair is required.
+* `Title` - An optional title. If not supplied it'll be parsed from the content (either the one supplied or the one fetched on the URL)
+* `Description` - An optional Description. If not supplied it'll be parsed from the content (either the one supplied or the one fetched on the URL)
+* `Folder` - An optional folder to put the bookmark in. If not supplied, it gets added to the default 'unread' folder.
+* `ResolveFinalURL` - You can set it to false if you know for sure that the URL is the final one, not shortened, redirected. If not specified the API will try to follow redirects to resolve the final URL. 
+* `Content` - The (html/plaintext) content can be optionally supplied. Useful for content behind login, paywalls etc. Required when supplying `PrivateSourceName`
+* `PrivateSourceName` - When specified, the URL is completely ignored. Requires `Content` to be specified. Used for adding non-fetchable content, e.g. emails
+
