@@ -8,9 +8,12 @@ If you want to access the full API, you need two things:
 You can pin the version in go.mod: `github.com/ochronus/instapaper-go-client v1.0.0`
 
 You can instantiate a new client like this:
-import "github.com/ochronus/instapaper-go-client/instapaper"
 
 ```go
+import "github.com/ochronus/instapaper-go-client/instapaper"
+.
+.
+.
 apiClient, err := instapaper.NewClient("YOUR CLIENT ID", "YOUR CLIENT SECRET", 
                                        "YOUR INSTAPAPER EMAIL ADDRESS", "YOUR INSTAPAPER PASSWORD")
 ```
