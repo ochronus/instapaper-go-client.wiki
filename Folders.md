@@ -4,7 +4,7 @@
 ## Operations
 ### List
 ```go
-svc := instapaper.FolderServiceOp{
+svc := instapaper.FolderService{
 			Client: apiClient,
 		}
 		folderList, err := svc.List()
