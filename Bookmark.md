@@ -5,7 +5,7 @@
 ### List
 
 ```go
-svc := instapaper.BookmarkServiceOp{
+svc := instapaper.BookmarkService{
 			Client: apiClient,
 		}
 		bookmarkList, err := svc.List(instapaper.BookmarkListRequestParams{
