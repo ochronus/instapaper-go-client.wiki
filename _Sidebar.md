@@ -13,3 +13,5 @@
 * [Folders](https://github.com/ochronus/instapaper-go-client/wiki/Folders)
     - [List](https://github.com/ochronus/instapaper-go-client/wiki/Folders#list)
     - [Add](https://github.com/ochronus/instapaper-go-client/wiki/Folders#add)
+    - [Delete](https://github.com/ochronus/instapaper-go-client/wiki/Folders#delete)
+    - [SetOrder](https://github.com/ochronus/instapaper-go-client/wiki/Folders#setorder)
